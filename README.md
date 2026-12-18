@@ -35,8 +35,7 @@ In either summary CSV, look for these entries in the `section` column.
 Use a fresh copy of the [reference version of the repository](https://github.com/alectois/Distinguishing-Causes-and-Triggers-in-Volcanic-and-Seismic-Processes/tree/20befea5301f7c89bbf9ebc2d3ec1837ef2f4d6e). **Keep the original results and figures for comparison.** The notebooks can overwrite these files.
 
 - **Software.** Use Python 3.14, pip and Git. [requirements.txt](requirements.txt) lists the dependencies. Some package versions are unpinned.
-- **Computing resources.** Both analyses run on a CPU without a GPU. Each case uses six hourly series over 264 hours plus a reference period.
-- **Network access.** Installation requires access to the Python Package Index and the [University of Vienna HMML repository](https://git01lab.cs.univie.ac.at/a1106307/hmml). The analysis notebooks require no waveform downloads.
+- Installation requires access to the Python Package Index and the [University of Vienna HMML repository](https://git01lab.cs.univie.ac.at/a1106307/hmml). The analysis notebooks require no waveform downloads.
 
 Open a terminal in the folder containing `requirements.txt`. Run the two commands for your system to create and activate a virtual environment.
 
